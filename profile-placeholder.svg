@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7661d9"/><stop offset="1" stop-color="#3aa6b8"/></linearGradient></defs>
+<rect width="500" height="500" fill="#171d35"/><circle cx="250" cy="190" r="95" fill="url(#g)" opacity=".9"/><path d="M80 500c15-120 78-185 170-185s155 65 170 185" fill="url(#g)" opacity=".9"/><text x="250" y="455" text-anchor="middle" fill="#fff" font-family="Arial" font-size="22">YOUR PHOTO</text>
+</svg>
